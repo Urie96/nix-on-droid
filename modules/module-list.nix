@@ -22,7 +22,6 @@
   ./environment/shell.nix
   ./home-manager.nix
   ./nixpkgs/options.nix
-  ./programs/fish.nix
   ./programs/nix-ld.nix
   ./terminal.nix
   ./time.nix
